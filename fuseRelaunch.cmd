@@ -1,0 +1,1 @@
+-intstyle "ise" -incremental -lib "unisims_ver" -lib "unimacro_ver" -lib "xilinxcorelib_ver" -lib "secureip" -o "D:/processor/tb_top_module_isim_beh.exe" -prj "D:/processor/tb_top_module_beh.prj" "work.tb_top_module" "work.glbl" 
